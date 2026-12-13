@@ -1,0 +1,7 @@
+# esclusi dalla pubblicazione
+.DS_Store
+.github/
+Papi/Fonti/
+*.md
+*.heic
+*.HEIC
